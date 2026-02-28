@@ -1,0 +1,28 @@
+{
+  "name": "LVGL_Driver",
+  "version": "1.0.0",
+  "keywords": "lvgl, display, driver",
+  "description": "LVGL Driver for ST7701 Display",
+  "authors": {
+    "name": "Garage Tinkering",
+    "maintainer": true
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "build": {
+    "srcDir": ".",
+    "includeDir": ".",
+    "libArchive": false
+  },
+  "dependencies": [
+    {
+      "name": "lvgl",
+      "version": "^9.3.0"
+    }
+  ]
+}
+

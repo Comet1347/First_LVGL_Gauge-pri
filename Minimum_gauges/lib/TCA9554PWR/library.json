@@ -1,0 +1,16 @@
+{
+  "name": "TCA9554PWR",
+  "version": "1.0.0",
+  "keywords": "io-expander, i2c",
+  "description": "Driver for TCA9554 I2C IO Expander",
+  "authors": {
+    "name": "From Working Example",
+    "maintainer": true
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "build": {
+    "srcDir": ".",
+    "includeDir": "."
+  }
+}

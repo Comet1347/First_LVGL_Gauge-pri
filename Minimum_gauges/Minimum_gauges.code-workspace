@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"name": "Minimum_gauges",
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.ino": "cpp",
+			"lvgl.h": "c"
+		}
+	}
+}
